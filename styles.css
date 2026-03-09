@@ -130,6 +130,22 @@ body {
     background-color: #333;
 }
 
+.download-button.outline {
+    background-color: transparent;
+    border: 1px solid #82837c;
+    color: #111;
+}
+
+.download-button.outline:hover {
+    background-color: #82837c;
+    color: #fff;
+}
+
+.download-button.outline:active {
+    background-color: #82837c;
+    color: #fff;
+}
+
 .page-label {
     position: fixed;
     top: 16px;
